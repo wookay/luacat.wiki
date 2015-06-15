@@ -2,6 +2,9 @@
  - https://github.com/nagadomi/waifu2x
 
 
+ CUDA 7 Downloads
+ - https://developer.nvidia.com/cuda-downloads
+
      $ curl -sk https://raw.githubusercontent.com/torch/ezinstall/master/install-luajit+torch | bash
      ...
      + packages installed:
