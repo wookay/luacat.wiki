@@ -1,6 +1,7 @@
 # waifu2x 설치
  - https://github.com/nagadomi/waifu2x
 
+
     $ curl -sk https://raw.githubusercontent.com/torch/ezinstall/master/install-luajit+torch | bash
     ...
     + packages installed:
@@ -21,3 +22,4 @@
     - optim     :  ok
     - cjson     :  ok
     - trepl     :  ok
+
